@@ -9,8 +9,7 @@ Review the Submission Instructions for guidance on completing and submitting thi
 [Computer Network - AAA (Authentication, Authorization and Accounting)](https://www.geeksforgeeks.org/computer-network-aaa-authentication-authorization-and-accounting/)
 
 _**Explain each of the three A’s as you would to a non-technical family member. Use an analogy or a story.**_
-
-
+* Authentication: The process of making sure someone is allowed to use a service/device. Done by asking for credentials like username and password or fingerprint or facial recognition.
 
 _**What should the administrator do if the ACS server fails to authenticate a user during AAA implementation?**_
 
