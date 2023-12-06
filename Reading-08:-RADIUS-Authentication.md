@@ -15,7 +15,10 @@ _**What should the administrator do if the ACS server fails to authenticate a us
 * _Accounting_: Monitoring and capturing things done by a user while using a device/application. 
 
 _**What is the role of the NAS in the AAA implementation using an ACS server? Use a diagram.**_
+
 [RADIUS Concepts](https://archive.is/27Y19)
+
+* To communicate with a central sever to authenticate users and authenticate their access to a system or service. 
 
 _**What are the benefits of using RADIUS for authentication and authorization?**_
 
